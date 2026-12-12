@@ -4,8 +4,8 @@
 <g transform="translate(15 33) scale(.65)">
   <rect width="512" height="512" rx="112" fill="#005B50"/>
   <circle cx="256" cy="250" r="190" fill="#FFF9EF"/>
-  <circle cx="256" cy="173" r="44" fill="#FFD166"/>
-  <g fill="none" stroke="#E6AE30" stroke-width="10" stroke-linecap="round">
+  <circle cx="256" cy="173" r="44" fill="#FFD166" stroke="#9C6100" stroke-width="6"/>
+  <g fill="none" stroke="#9C6100" stroke-width="10" stroke-linecap="round">
     <path d="M256 107v-17M206 124l-12-14M306 124l12-14M186 173h-16M326 173h16"/>
   </g>
   <path d="M256 283c-4-42-4-70 0-92" stroke="#005B50" stroke-width="13" fill="none" stroke-linecap="round"/>
