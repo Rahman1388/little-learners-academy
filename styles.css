@@ -299,3 +299,13 @@ select:focus-visible,input:focus-visible,textarea:focus-visible{
  .brandLink{max-width:min(240px,100%)}
  .brandLockup{max-width:240px}
 }
+
+/* 2026-12-12 Touch target follow-up */
+/* Large, labeled navigation targets for phones and tablets. */
+.menuTitle button{min-width:56px;width:56px;min-height:56px;height:56px}
+.menuSections a{min-height:56px}
+.mainMenu a{line-height:1.5}
+@media(max-width:600px){
+ .menuSections a{font-size:16px}
+ .mainMenu{max-height:calc(100dvh - 86px)}
+}
