@@ -22,6 +22,10 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Check Academy colours, header sizes and key touch controls
+        run: |
+          node scripts/check-home-design.cjs
+
       - name: Check JavaScript syntax
         run: |
           node --check app.js
