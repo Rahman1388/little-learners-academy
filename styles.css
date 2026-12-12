@@ -129,38 +129,45 @@ linear-gradient(145deg,#fffdf7,#f4fbff 46%,#fff3f8);border-color:#fff;box-shadow
 }
 
 
-/* 2026-12-12 Accessible Academy Visual System
-   Scope: shared home/lesson styles; no changes to saved progress or speech assets.
-   Contrast samples against white: ink #17324D 13.13:1,
-   action #0B5E75 7.31:1, link #114E76 8.84:1, green #0B6758 6.78:1.
+/* 2026-12-12 Approved Little Learning Academy UI foundation
+   Design record: forest teal #005B50, navy #16324A, warm ivory #FFF9EF,
+   sunshine #FFD166, WCAG 2.2 target, and 56px principal touch controls.
+   The named fonts remain CSS preferences until licensed local WOFF2 is installed.
+   Does not alter learning progress or audio assets.
 */
 :root{
-  --ink:#17324D;
-  --blue:#0B5E75;
-  --lla-navy:#17324D;
-  --lla-teal:#0B5E75;
-  --lla-green:#0B6758;
-  --lla-maroon:#8A1538;
-  --lla-cream:#FFF7E3;
-  --lla-sky:#E7F6FF;
-  --lla-focus:#8A1538;
+ --ink:#16324A;
+ --blue:#005B50;
+ --lla-navy:#16324A;
+ --lla-teal:#005B50;
+ --lla-ivory:#FFF9EF;
+ --lla-gold:#FFD166;
+ --lla-sky:#DDF3FF;
+ --lla-mint:#E2F5E9;
+ --lla-peach:#FCE3D6;
+ --lla-lavender:#EEE7FF;
+ --lla-maroon:#8A1538;
+ --lla-focus:#8A1538;
 }
 html{font-size:100%;scroll-padding-top:98px;-webkit-text-size-adjust:100%}
 body{
-  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
-  color:var(--lla-navy);
-  font-size:16px;
-  line-height:1.55;
+ font-family:"Nunito Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+ color:var(--lla-navy);
+ background:radial-gradient(circle at 12% 8%,#FFE9A4,transparent 18%),linear-gradient(155deg,#DDF3FF,var(--lla-ivory) 57%,#E2F5E9);
+ font-size:16px;line-height:1.6;
 }
 :lang(ar),[dir="rtl"],.ar,.itemAr{
-  font-family:Tahoma,"Noto Sans Arabic",Arial,sans-serif;
-  line-height:1.75;
+ font-family:"Noto Sans Arabic",Tahoma,Arial,sans-serif;
+ line-height:1.85;
+}
+.arPhonics,[data-arabic-reading]{
+ font-family:"Noto Naskh Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;
+ line-height:1.9;
 }
 a{color:var(--lla-teal);overflow-wrap:anywhere}
-a:focus-visible,button:focus-visible,summary:focus-visible,
-[role="button"]:focus-visible,select:focus-visible,input:focus-visible{
-  outline:4px solid var(--lla-focus);
-  outline-offset:3px;
+a:focus-visible,button:focus-visible,summary:focus-visible,[role="button"]:focus-visible,
+select:focus-visible,input:focus-visible,textarea:focus-visible{
+ outline:4px solid var(--lla-focus);outline-offset:3px;
 }
 .brand{display:flex;align-items:center;gap:10px;line-height:1.22;color:var(--lla-navy)}
 .brandMark{display:block;width:43px;height:43px;object-fit:contain;border-radius:12px;flex-shrink:0}
@@ -169,47 +176,47 @@ a:focus-visible,button:focus-visible,summary:focus-visible,
 .hero h1,.hero h2,.sectionTitle,.questPromo h2{color:var(--lla-navy);line-height:1.22}
 .hero>p,.questPromo p{line-height:1.65}
 .hero .heroScope{font-size:clamp(15px,2vw,17px);font-weight:750;color:#17446B}
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:48px;
-  line-height:1.4;background:var(--lla-teal);box-shadow:0 5px 0 #074658}
-.btn:hover{background:#074B5D}
-.btn.secondary{color:#6E5415}
-.questGo,.questBanner{background:var(--lla-green);box-shadow:0 5px #065044}
-.questGoSecondary{background:#114E76;box-shadow:0 5px #093956}
-.menuToggle{background:#114E76;box-shadow:0 4px #0A3D5D}
-.menuToggle[aria-expanded="true"]{background:var(--lla-maroon)}
-.speakBtn,.voicePreview,.gameChoice,.answers button,.voiceOption{min-height:48px}
-.subject small,.lessonCard small,.gameChoice small,.footer,.voiceDisclosure{
-  color:#465E70;
+.btn,.speakBtn,.voicePreview,.gameChoice,.answers button,.voiceOption,.menuToggle,.menuSections a{
+ min-height:56px;
 }
-.menuSections a{font-size:16px;line-height:1.5;min-height:48px}
-.menuSections a:hover,.nav a:hover{background:#E7F6FF}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;line-height:1.4;
+ background:var(--lla-teal);box-shadow:0 5px 0 #003D36;color:#fff}
+.btn:hover{background:#00483F}
+.btn.secondary{background:#FFF1BD;color:#604914;box-shadow:0 5px 0 #D0AD45}
+.questGo,.questBanner{background:var(--lla-teal);box-shadow:0 5px #003D36;min-height:56px}
+.questGoSecondary{background:#114E76;box-shadow:0 5px #093956}
+.menuToggle{background:var(--lla-teal);box-shadow:0 4px #003D36}
+.menuToggle[aria-expanded="true"]{background:var(--lla-maroon)}
+.speakBtn{background:#DDF3FF;color:#114E76}
+.speakBtn.arBtn{background:#FFF1BD;color:#604914}
+.subject small,.lessonCard small,.gameChoice small,.footer,.voiceDisclosure{color:#465E70}
+.menuSections a{font-size:16px;line-height:1.5}
+.menuSections a:hover{background:var(--lla-sky)}
+#lessonTitle{font-size:clamp(32px,5vw,44px)}
+.item>b{font-size:clamp(24px,3.5vw,34px)}
 .qualityNote{
-  margin:16px auto 0;
-  max-width:780px;
-  text-align:left;
-  padding:13px 15px;
-  background:#EDF8F4;
-  border:2px solid #A6D0C2;
-  border-radius:16px;
-  color:#174A40;
-  font-size:14px;
-  line-height:1.6;
+ margin:16px auto 0;max-width:780px;text-align:left;
+ padding:13px 15px;background:var(--lla-mint);
+ border:2px solid #A6D0C2;border-radius:16px;
+ color:#14532D;font-size:14px;line-height:1.65;
 }
 .qualityNote a{color:#114E76;font-weight:850;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:600px){
-  .brand{max-width:170px;gap:7px}
-  .brandMark{width:34px;height:34px}
-  .brandWords{font-size:14px}
-  .brandWords small{font-size:10px}
-  .hero h1{font-size:clamp(30px,8vw,48px)}
-  .subject small,.lessonCard small{font-size:14px}
-  .qualityNote{text-align:start}
+ .top{flex-wrap:wrap}
+ .brand{max-width:190px;gap:7px}
+ .brandMark{width:34px;height:34px}
+ .brandWords{font-size:14px}
+ .brandWords small{font-size:10px}
+ .hero h1{font-size:clamp(30px,8vw,48px)}
+ .subject small,.lessonCard small{font-size:14px}
+ .qualityNote{text-align:start}
+ .topRight{flex:1;min-width:0;justify-content:flex-end}
 }
 @media(max-width:360px){
-  .brand{max-width:145px}
-  .brandWords small{display:none}
+ .brand{max-width:145px}
+ .brandWords small{display:none}
 }
 @media(prefers-reduced-motion:reduce){
-  .btn,.questGo,.subject,.lessonCard,.memoryCard,.answers button{transition:none!important}
-  .subject:hover,.lessonCard:hover,.memoryCard:hover{transform:none}
+ .btn,.questGo,.subject,.lessonCard,.memoryCard,.answers button{transition:none!important}
+ .subject:hover,.lessonCard:hover,.memoryCard:hover{transform:none}
 }
