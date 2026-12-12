@@ -4,7 +4,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#79d8ff">
+  <meta name="theme-color" content="#0B5E75">
   <meta name="description" content="Little Learners Academy — bilingual English-Arabic primary learning for children in Qatar.">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,7 +18,7 @@
 <body>
   <main class="wrap">
     <header class="top">
-      <div class="brand">🌟 Little Learners Academy</div>
+      <div class="brand"><img class="brandMark" src="./icon.svg" alt="" width="43" height="43"><span class="brandWords">Little Learners Academy<small>Learn • Explore • Grow</small></span></div>
       <div class="topRight">
         <button id="menuToggle" class="menuToggle" type="button" aria-expanded="false" aria-controls="mainMenu" aria-label="Open menu • افتح القائمة">☰ <span>Menu • القائمة</span></button>
         <span id="starCount" class="pill">⭐ 0</span>
@@ -102,7 +102,7 @@
         <h1>My Learning World</h1>
         <h2>عالمي التعليمي</h2>
         <p><b>Learn • Explore • Grow</b></p>
-        <p>Target: age 6–7 • Qatar Grade 1 • British Year 2 core • US Grade 1</p>
+        <p class="heroScope">Start with Grade 1 foundations • Explore supplementary practice across Grades 1–6</p>
         <p><a class="btn" href="./choose-grade.html">🎓 Choose My Grade • اختر صفّي الدراسي ➜</a> <a class="btn secondary" href="./school-pathways.html">📘 Find School Topics • مواضيع المدرسة ➜</a></p>
         <p><a class="btn" href="./three-step-route.html">🗺️ My 3-Step Learning Route • مسار التعلّم في ٣ خطوات ➜</a></p>
         <p><a class="btn secondary" href="./curriculum-compass.html">🧭 Compare with school curriculum • قارن مع منهج المدرسة</a></p>
@@ -118,7 +118,8 @@
           <input id="voice" type="hidden" value="girl">
           <p id="homeVoiceStatus" class="voiceStatus" role="status" aria-live="polite"></p>
         </div>
-        <div class="notice">For Arabic-speaking children learning in English-medium or bilingual schools: short instructions, clear audio, pictures, repetition and active recall.</div>
+        <div class="notice">For families learning in English and Arabic: short instructions, pictures, repetition and active practice. Some recordings and Arabic wording still require independent specialist review.</div>
+        <aside class="qualityNote" aria-label="Parent quality information">🔎 <strong>Parent quality note:</strong> This is an independent learning pilot, not a certified school curriculum. If a word sounds unclear, use <a href="./sound-help.html">Sound Help</a> or the <a href="./audio-review.html">Audio Review</a> before using that pronunciation to teach a child. <span lang="ar" dir="rtl">المحتوى الصوتي قيد المراجعة.</span></aside>
       </section>
 
       <section class="questPromo" aria-labelledby="questPromoTitle">
