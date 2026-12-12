@@ -21,7 +21,8 @@ assert(css.includes("--lla-teal:#005B50")&&css.includes("--lla-navy:#16324A"),"R
 assert(html.includes('src="./academy-header.svg"'),"Homepage does not load the horizontal header");
 assert(logo.includes('viewBox="0 0 1200 400"'),"Header aspect ratio changed unexpectedly");
 assert(logo.includes('stroke="#9C6100"'),"Sun-outline contrast fix missing");
-assert(css.includes("max-width:360px")&&css.includes("max-width:330px")&&css.includes("max-width:260px"),"Expected responsive header sizes not present");
+assert(logo.includes('font-size="60"')&&logo.includes("Learn • Discover • Grow"),"Header slogan too small or missing");
+assert(css.includes("max-width:360px")&&css.includes("max-width:330px")&&css.includes("max-width:320px")&&css.includes("max-width:280px"),"Expected responsive header widths not present");
 assert(css.includes(".menuTitle button{min-width:56px"),"Menu close target too small");
 assert(css.includes(".menuSections a{min-height:56px"),"Menu links target size regression");
 assert(html.includes('href="./choose-grade.html"'),"Grade selector missing from main page");
