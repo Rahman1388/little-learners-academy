@@ -220,3 +220,28 @@ select:focus-visible,input:focus-visible,textarea:focus-visible{
  .btn,.questGo,.subject,.lessonCard,.memoryCard,.answers button{transition:none!important}
  .subject:hover,.lessonCard:hover,.memoryCard:hover{transform:none}
 }
+
+/* 2026-12-12 Compact header lockup refinement */
+.top{min-height:92px;padding:12px 17px;border-radius:23px;align-items:center}
+.brand{flex:1 1 310px;min-width:0;gap:14px;max-width:none}
+.brandMark{width:64px;height:64px;flex:0 0 64px;border-radius:16px}
+.brandWords{font-size:clamp(21px,2.4vw,28px);font-weight:900;letter-spacing:-.025em;line-height:1.14}
+.brandWords small{font-size:clamp(12px,1.25vw,15px);letter-spacing:.015em;margin-top:6px;color:#005B50;line-height:1.35}
+.topRight{flex:0 1 auto}
+@media(max-width:720px){
+ .top{min-height:76px;gap:10px;padding:10px 12px;flex-wrap:wrap}
+ .brand{flex:1 1 210px;max-width:none;gap:10px}
+ .brandMark{width:50px;height:50px;flex-basis:50px;border-radius:13px}
+ .brandWords{font-size:clamp(17px,4.5vw,22px)}
+ .brandWords small{display:block;font-size:clamp(11px,2.7vw,13px);margin-top:3px}
+ .topRight{flex:0 1 auto;min-width:0;gap:5px}
+}
+@media(max-width:430px){
+ .top{gap:8px}
+ .brand{flex:1 1 180px;max-width:none}
+ .brandMark{width:45px;height:45px;flex-basis:45px}
+ .brandWords{font-size:clamp(16px,4.2vw,19px)}
+ .brandWords small{font-size:11px}
+ .topRight .pill{font-size:12px}
+}
+@media(max-width:350px){.brandWords small{display:block}}
