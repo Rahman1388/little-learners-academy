@@ -309,3 +309,14 @@ select:focus-visible,input:focus-visible,textarea:focus-visible{
  .menuSections a{font-size:16px}
  .mainMenu{max-height:calc(100dvh - 86px)}
 }
+
+/* 2026-12-12 Header subtitle readability correction */
+/* Keep the vector wordmark at a readable width on phones without widening the viewport. */
+@media(max-width:600px){
+ .brandLink{flex:0 1 320px;max-width:min(320px,100%)}
+ .brandLockup{max-width:320px;width:100%;height:auto}
+}
+@media(max-width:360px){
+ .brandLink{flex:0 1 280px;max-width:min(280px,100%)}
+ .brandLockup{max-width:280px}
+}
