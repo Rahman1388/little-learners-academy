@@ -127,3 +127,89 @@ linear-gradient(145deg,#fffdf7,#f4fbff 46%,#fff3f8);border-color:#fff;box-shadow
  .menuSections a{font-size:15px;min-height:50px}
  .moreAdventuresBody{padding:0 6px 8px}
 }
+
+
+/* 2026-12-12 Accessible Academy Visual System
+   Scope: shared home/lesson styles; no changes to saved progress or speech assets.
+   Contrast samples against white: ink #17324D 13.13:1,
+   action #0B5E75 7.31:1, link #114E76 8.84:1, green #0B6758 6.78:1.
+*/
+:root{
+  --ink:#17324D;
+  --blue:#0B5E75;
+  --lla-navy:#17324D;
+  --lla-teal:#0B5E75;
+  --lla-green:#0B6758;
+  --lla-maroon:#8A1538;
+  --lla-cream:#FFF7E3;
+  --lla-sky:#E7F6FF;
+  --lla-focus:#8A1538;
+}
+html{font-size:100%;scroll-padding-top:98px;-webkit-text-size-adjust:100%}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+  color:var(--lla-navy);
+  font-size:16px;
+  line-height:1.55;
+}
+:lang(ar),[dir="rtl"],.ar,.itemAr{
+  font-family:Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+  line-height:1.75;
+}
+a{color:var(--lla-teal);overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible,summary:focus-visible,
+[role="button"]:focus-visible,select:focus-visible,input:focus-visible{
+  outline:4px solid var(--lla-focus);
+  outline-offset:3px;
+}
+.brand{display:flex;align-items:center;gap:10px;line-height:1.22;color:var(--lla-navy)}
+.brandMark{display:block;width:43px;height:43px;object-fit:contain;border-radius:12px;flex-shrink:0}
+.brandWords{display:block;font-size:clamp(14px,1.8vw,20px);font-weight:900}
+.brandWords small{display:block;font-size:12px;font-weight:750;color:#17446B;letter-spacing:.01em;margin-top:3px}
+.hero h1,.hero h2,.sectionTitle,.questPromo h2{color:var(--lla-navy);line-height:1.22}
+.hero>p,.questPromo p{line-height:1.65}
+.hero .heroScope{font-size:clamp(15px,2vw,17px);font-weight:750;color:#17446B}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:48px;
+  line-height:1.4;background:var(--lla-teal);box-shadow:0 5px 0 #074658}
+.btn:hover{background:#074B5D}
+.btn.secondary{color:#6E5415}
+.questGo,.questBanner{background:var(--lla-green);box-shadow:0 5px #065044}
+.questGoSecondary{background:#114E76;box-shadow:0 5px #093956}
+.menuToggle{background:#114E76;box-shadow:0 4px #0A3D5D}
+.menuToggle[aria-expanded="true"]{background:var(--lla-maroon)}
+.speakBtn,.voicePreview,.gameChoice,.answers button,.voiceOption{min-height:48px}
+.subject small,.lessonCard small,.gameChoice small,.footer,.voiceDisclosure{
+  color:#465E70;
+}
+.menuSections a{font-size:16px;line-height:1.5;min-height:48px}
+.menuSections a:hover,.nav a:hover{background:#E7F6FF}
+.qualityNote{
+  margin:16px auto 0;
+  max-width:780px;
+  text-align:left;
+  padding:13px 15px;
+  background:#EDF8F4;
+  border:2px solid #A6D0C2;
+  border-radius:16px;
+  color:#174A40;
+  font-size:14px;
+  line-height:1.6;
+}
+.qualityNote a{color:#114E76;font-weight:850;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){
+  .brand{max-width:170px;gap:7px}
+  .brandMark{width:34px;height:34px}
+  .brandWords{font-size:14px}
+  .brandWords small{font-size:10px}
+  .hero h1{font-size:clamp(30px,8vw,48px)}
+  .subject small,.lessonCard small{font-size:14px}
+  .qualityNote{text-align:start}
+}
+@media(max-width:360px){
+  .brand{max-width:145px}
+  .brandWords small{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn,.questGo,.subject,.lessonCard,.memoryCard,.answers button{transition:none!important}
+  .subject:hover,.lessonCard:hover,.memoryCard:hover{transform:none}
+}
