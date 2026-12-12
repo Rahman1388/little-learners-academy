@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="110" fill="#79d8ff"/>
-  <circle cx="256" cy="250" r="172" fill="#fff7cf"/>
-  <path d="M150 206c0-30 24-54 54-54h104c30 0 54 24 54 54v118c0 20-16 36-36 36H186c-20 0-36-16-36-36z" fill="#ffffff"/>
-  <path d="M175 214h162v22H175z" fill="#1184e8"/>
-  <path d="M196 257h120v20H196zm0 43h86v20h-86z" fill="#ffcf4d"/>
-  <circle cx="363" cy="147" r="46" fill="#ffffff"/>
-  <text x="363" y="164" text-anchor="middle" font-size="52" font-family="Arial" font-weight="700">★</text>
-  <text x="256" y="410" text-anchor="middle" font-size="58" font-family="Arial" font-weight="900" fill="#173f76">LLA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Little Learning Academy — rising sun, leaves and an open learning book</title>
+  <rect width="512" height="512" rx="112" fill="#005B50"/>
+  <circle cx="256" cy="250" r="190" fill="#FFF9EF"/>
+  <circle cx="256" cy="173" r="44" fill="#FFD166"/>
+  <g fill="none" stroke="#E6AE30" stroke-width="10" stroke-linecap="round">
+    <path d="M256 107v-17M206 124l-12-14M306 124l12-14M186 173h-16M326 173h16"/>
+  </g>
+  <path d="M256 283c-4-42-4-70 0-92" stroke="#005B50" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M249 232c-39-38-64-30-73-20 0 31 29 56 73 54z" fill="#4DBD91"/>
+  <path d="M263 245c42-48 73-43 82-32-2 36-37 65-82 67z" fill="#228A73"/>
+  <path d="M255 283c-38-22-84-32-143-16v109c55-11 111-2 143 20z" fill="#FFFFFF" stroke="#16324A" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M257 283c39-22 86-32 143-16v109c-56-11-111-2-143 20z" fill="#DDF3FF" stroke="#16324A" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M256 283v114" fill="none" stroke="#16324A" stroke-width="12" stroke-linecap="round"/>
+  <g fill="none" stroke="#98A9B0" stroke-width="8" stroke-linecap="round">
+    <path d="M142 299c32-2 61 5 83 16M142 333c32-2 61 5 83 16"/>
+    <path d="M286 315c24-12 50-19 84-16M286 349c24-12 50-19 84-16"/>
+  </g>
+  <path d="M128 404c48-6 92 1 127 23 36-22 81-29 130-23" fill="none" stroke="#005B50" stroke-width="14" stroke-linecap="round"/>
 </svg>
