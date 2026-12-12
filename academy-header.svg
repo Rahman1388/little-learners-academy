@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Little Learners Academy — Learn, Discover, Grow</title>
+<desc id="desc">An open book with green leaves growing toward a golden sun, beside the Little Learners Academy name and slogan.</desc>
+<g transform="translate(15 33) scale(.65)">
+  <rect width="512" height="512" rx="112" fill="#005B50"/>
+  <circle cx="256" cy="250" r="190" fill="#FFF9EF"/>
+  <circle cx="256" cy="173" r="44" fill="#FFD166"/>
+  <g fill="none" stroke="#E6AE30" stroke-width="10" stroke-linecap="round">
+    <path d="M256 107v-17M206 124l-12-14M306 124l12-14M186 173h-16M326 173h16"/>
+  </g>
+  <path d="M256 283c-4-42-4-70 0-92" stroke="#005B50" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M249 232c-39-38-64-30-73-20 0 31 29 56 73 54z" fill="#4DBD91"/>
+  <path d="M263 245c42-48 73-43 82-32-2 36-37 65-82 67z" fill="#228A73"/>
+  <path d="M255 283c-38-22-84-32-143-16v109c55-11 111-2 143 20z" fill="#FFFFFF" stroke="#16324A" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M257 283c39-22 86-32 143-16v109c-56-11-111-2-143 20z" fill="#DDF3FF" stroke="#16324A" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M256 283v114" fill="none" stroke="#16324A" stroke-width="12" stroke-linecap="round"/>
+  <g fill="none" stroke="#98A9B0" stroke-width="8" stroke-linecap="round">
+    <path d="M142 299c32-2 61 5 83 16M142 333c32-2 61 5 83 16"/>
+    <path d="M286 315c24-12 50-19 84-16M286 349c24-12 50-19 84-16"/>
+  </g>
+  <path d="M128 404c48-6 92 1 127 23 36-22 81-29 130-23" fill="none" stroke="#005B50" stroke-width="14" stroke-linecap="round"/>
+</g>
+<g font-family="Nunito Sans, Arial, sans-serif" font-weight="800" text-anchor="start">
+  <text x="385" y="155" fill="#16324A" font-size="87" letter-spacing="-2">Little Learners</text>
+  <text x="385" y="251" fill="#005B50" font-size="99" letter-spacing="-2">Academy</text>
+</g>
+<text x="386" y="313" font-family="Nunito Sans, Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="3" fill="#16324A">LEARN  •  DISCOVER  •  GROW</text>
+</svg>
