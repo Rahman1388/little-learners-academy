@@ -1,5 +1,7 @@
 # Little Learners Academy
 
+> **ONE CURRENT MASTER GUIDE (12 DECEMBER 2026): [START-HERE.md](START-HERE.md).** This is the only file to use for future project status and resuming development. The dated updates and continuity log below are historical evidence and should not be treated as separate current versions. The live app is the repository's `main` branch at https://rahman1388.github.io/little-learners-academy/ .
+
 **Learn • Explore • Grow**
 
 An independent bilingual English–Arabic learning platform for primary-school children.
