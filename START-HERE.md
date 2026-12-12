@@ -21,6 +21,13 @@ Changes saved in the existing main GitHub application, not a new app:
 - PWA manifest colours reflect teal and ivory; the service-worker cache is now `lla-v91` for the visible update.
 - Lossless WebP design exports were generated in the working conversation as separate downloadable assets (512px, 1024px, 2048px icon and 600x200 / 1200x400 horizontal lockups). **GitHub currently uses the scalable SVG icon**; do not claim WebP was deployed to the live app unless it has actually been uploaded and checked.
 
+### 12 December 2026 — Horizontal header display correction
+- The owner reported that the earlier full-width logo preview was **not actually appearing** on the public website. The prior release only enlarged the icon-and-text header. This was a mismatch between preview and deployed HTML.
+- Added **`academy-header.svg`**: a compact, scalable horizontal lockup with open book, green leaves, golden sun and two-line "Little Learners Academy" wordmark with "Learn • Discover • Grow".
+- The live-app homepage **`index.html` now references `./academy-header.svg` directly** instead of the old miniature icon plus inline text; responsive rules were added to `styles.css` for mobile/tablet/desktop.
+- `sw.js` precaches the new file, and its cache was bumped to **`lla-v92`**. This is a **vector recreation of the approved composition**, not the originally exported WebP raster. The reference WebP file remains a downloadable design preview until deliberately uploaded.
+- These code changes preserve learning content, stored progress keys, audio recordings and existing navigation. Automated workflow and actual iPhone display checks are separate release gates; do not imply public visibility until GitHub Pages deployment and browser refresh are confirmed.
+
 ### 3. Approved design baseline (12 December 2026)
 - Theme: *Growing Through Learning* — nature-inspired, contemporary, warm and safe for young learners.
 - Identity: book (knowledge) + leaves (growth) + sun (possibility); a clear, simple icon at mobile and tablet sizes.
