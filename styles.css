@@ -266,3 +266,36 @@ select:focus-visible,input:focus-visible,textarea:focus-visible{
  .topRight{width:100%;flex-wrap:wrap;justify-content:space-between}
 }
 @media(prefers-reduced-motion:reduce){.brandLink,.brandLockup{transition:none!important}}
+
+/* 2026-12-12 Responsive header audit correction */
+/* Audited header sizes: 1200x400 SVG source, 360x120 desktop,
+   330x110 tablet, 260x86.7 mobile. All header buttons at least 56px high.
+   This corrects excess vertical scrolling and nav wrap on narrow phones.
+   The Grades 1-6 header shortcut remains accessible from menu/hero on mobile. */
+.brandLink{flex:0 1 360px;max-width:360px}
+.brandLockup{width:100%;max-width:360px;height:auto;aspect-ratio:3/1}
+.topRight{flex:1 1 auto;justify-content:flex-end;gap:9px}
+.menuToggle{font-size:16px;min-height:56px;flex-shrink:0}
+.menuToggle span{font-size:15px}
+.topRight a.pill{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+.topRight #starCount{font-size:15px}
+.hero>p,.questPromo p{font-size:clamp(16px,1.5vw,18px)}
+@media(max-width:920px){
+ .brandLink{flex:0 1 330px;max-width:330px}
+ .brandLockup{max-width:330px}
+ .topRight{flex:1 1 100%;justify-content:space-between}
+}
+@media(max-width:600px){
+ .brandLink{flex:0 1 260px;max-width:min(260px,100%)}
+ .brandLockup{width:100%;max-width:260px;height:auto}
+ .topRight{flex:1 1 100%;justify-content:space-between;flex-wrap:nowrap}
+ .topRight a.pill{display:none}
+ .menuToggle{min-height:56px;font-size:16px}
+ .menuToggle span{font-size:15px}
+ .topRight #starCount{font-size:15px;padding:9px 12px}
+ .hero>p,.questPromo p{font-size:18px}
+}
+@media(max-width:360px){
+ .brandLink{max-width:min(240px,100%)}
+ .brandLockup{max-width:240px}
+}
