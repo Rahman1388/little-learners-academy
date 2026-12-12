@@ -245,3 +245,24 @@ select:focus-visible,input:focus-visible,textarea:focus-visible{
  .topRight .pill{font-size:12px}
 }
 @media(max-width:350px){.brandWords small{display:block}}
+
+/* 2026-12-12: display the actual horizontal Academy header instead of a tiny icon + inline text.
+   Brand remains a vector image with intrinsic aspect ratio so it is crisp on retina displays.
+   Header navigation is kept separate, keyboard accessible and visible on mobile. */
+.top{flex-wrap:wrap;gap:12px;padding:12px 17px}
+.brandLink{display:flex;flex:1 1 390px;max-width:510px;min-width:0;align-items:center;text-decoration:none;min-height:0}
+.brandLink:hover{background:transparent}
+.brandLockup{display:block;width:100%;max-width:500px;height:auto;aspect-ratio:3/1;object-fit:contain;object-position:left center}
+.topRight{flex:0 1 auto;justify-content:flex-end;min-width:0}
+@media(max-width:920px){
+ .brandLink{flex:1 1 100%;max-width:none}
+ .brandLockup{max-width:450px}
+ .topRight{flex:1 1 100%;justify-content:space-between}
+}
+@media(max-width:430px){
+ .top{padding:9px;gap:6px}
+ .brandLink{flex-basis:100%;max-width:100%;min-width:0}
+ .brandLockup{max-width:100%;width:100%;height:auto}
+ .topRight{width:100%;flex-wrap:wrap;justify-content:space-between}
+}
+@media(prefers-reduced-motion:reduce){.brandLink,.brandLockup{transition:none!important}}
